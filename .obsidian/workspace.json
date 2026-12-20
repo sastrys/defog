@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "02a9b80a48fbe4e5",
+    "type": "split",
+    "children": [
+      {
+        "id": "1aa3bbe7a2e2da7e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "19c994164c3107a4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "plan/defog_design_spec.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "defog_design_spec"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fdb966b61b3922e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "c31952e188f9c573",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "488ae4f75c146d34",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b1d859fbcba5a766",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4cea4c4c0fdc4475",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a8b83934bfdc23c3",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe7fffb8cb0a57bb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7554de2ec4507230",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "plan/defog_design_spec.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for defog_design_spec"
+            }
+          },
+          {
+            "id": "4c81035871f636cd",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "plan/defog_design_spec.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from defog_design_spec"
+            }
+          },
+          {
+            "id": "49fcad1b04b8dda8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "10a5eddd929bc95a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "aa621ec7bbaab538",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "plan/defog_design_spec.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of defog_design_spec"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "19c994164c3107a4",
+  "lastOpenFiles": [
+    "defog",
+    "tmp/defog-report/index.html",
+    "tmp/defog-report",
+    "tmp/defog-contain.dot",
+    "tmp",
+    "internal/core/core_test.go",
+    "internal/parsing/parser_test.go",
+    "internal/discovery/discovery_test.go",
+    "internal/cli/cli.go",
+    "internal/cli",
+    "internal/gitutil/git.go"
+  ]
+}
